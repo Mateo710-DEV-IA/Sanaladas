@@ -117,7 +117,7 @@ body {
 /* 3 & 4. SECCIÓN HERO (CONTENIDO PRINCIPAL Y IMAGEN) */
 .hero-section {
   /* Alto mínimo para que la imagen se vea desde el inicio */
-  min-height: calc(100vh - 40px); 
+  
   display: flex;
   align-items: stretch;
   width: 100%;
@@ -137,7 +137,7 @@ body {
   width: 100%;
   max-width: 100%;
   margin-top: 0;
-  padding:0;
+  padding: 0;
   align-items: flex-start;
 }
 
@@ -145,28 +145,28 @@ body {
 
 .text-area {
   font-family: BenchNine;
-  flex: 1 1 50%;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
+  flex: 1 1 40%;
+  display: grid;
+  grid-template-columns: 1fr;
+  justify-content: right;
   
   text-align: left;
-  padding: 150px 6vw 60px 12vw;
+  padding: 200px 6vw 60px 12vw;
   z-index: 2;
 }
 
 .tagline {
-  font-size: 2.2rem;      /* Aumenta el tamaño */
-  font-weight: 600;
+  font-size: 2.5rem;      /* Aumenta el tamaño */
+  font-weight: 400;
   margin-bottom: 18px;
-  line-height: 1.2;
+  line-height: 1.1;
 }
 
 .main-title {
   font-size: 3rem;        /* Aumenta el tamaño */
   line-height: 1.15;
   font-family: Merriweather;
-  font-weight: 700;
+  font-weight: 00;
   margin-bottom: 30px;
   text-align: left;
 }
