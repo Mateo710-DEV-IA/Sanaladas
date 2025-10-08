@@ -125,7 +125,7 @@ body {
   /* Permite que la sección suba detrás del main-nav */
   position: relative;
   /* Valor aproximado de la altura de .main-nav (ajusta si es necesario) */
-  margin-top: -95px; 
+  margin-top: -207px; 
   /* Compensamos el margen negativo para que el contenido no se oculte */
   padding-top: 95px; 
   /* Colocamos justo detrás de la nav (z-index: 1010) */
@@ -136,8 +136,8 @@ body {
   display: flex;
   width: 100%;
   max-width: 100%;
-  margin: 0;
-  padding: 0;
+  margin-top: 0;
+  padding:0;
   align-items: flex-start;
 }
 
@@ -151,16 +151,22 @@ body {
   justify-content: center;
   
   text-align: left;
-  padding: 60px 6vw 60px 12vw;
+  padding: 150px 6vw 60px 12vw;
   z-index: 2;
 }
 
+.tagline {
+  font-size: 2.2rem;      /* Aumenta el tamaño */
+  font-weight: 600;
+  margin-bottom: 18px;
+  line-height: 1.2;
+}
+
 .main-title {
-  padding-left: 0;
+  font-size: 3rem;        /* Aumenta el tamaño */
+  line-height: 1.15;
   font-family: Merriweather;
-  font-size: 40px;
   font-weight: 700;
-  line-height: 60px;
   margin-bottom: 30px;
   text-align: left;
 }
