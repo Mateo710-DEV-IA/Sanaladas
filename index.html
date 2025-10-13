@@ -9,17 +9,60 @@
     <link rel="icon" type="image/svg+xml" href="/vite.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>sanaladas</title>
+    <style>
+      /* Botón blanco encima del widget */
+      #white-dot {
+        position: fixed;
+        bottom: 30px;
+        right: 60px;
+        width: 200px;
+        height: 15px;           /* Mejor altura para el texto */
+        background: white;
+        border: none;
+        border-radius: 6px;     /* Ligeramente redondeado, puedes poner 0 si lo quieres totalmente cuadrado */
+        z-index: 10000;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+        cursor: pointer;
+        transition: all 0.2s ease;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-decoration: none;
+        font-family: 'Poppins', Arial, sans-serif;
+        font-size: 14px;
+        color: #222;
+        font-weight: 600;
+      }
+
+      /* Efecto al pasar el mouse */
+      #white-dot:hover {
+        background: #f1f1f1;
+        transform: scale(1.05);
+      }
+
+      /* Enfoque accesible */
+      #white-dot:focus {
+        outline: none;          /* Sin borde negro al enfocar */
+      }
+    </style>
   </head>
   <body>
     <div id="root"></div>
 
-    <!-- Pon el widget DESPUÉS del root -->
+    <!-- Widget original (sin tocar) -->
     <elevenlabs-convai 
       agent-id="agent_8201k6zsbaxfeme9vxct5nca57ew"
       style="position: fixed; bottom: 20px; right: 20px; z-index: 9999;">
     </elevenlabs-convai>
 
+    <!-- Botón blanco encima -->
+    <a id="white-dot" href="https://www.sanaladas.com/" target="_blank" rel="noopener noreferrer">
+      www.sanaladas.com
+    </a>
+
     <script src="https://unpkg.com/@elevenlabs/convai-widget-embed" async type="text/javascript"></script>
     <script type="module" src="/src/main.tsx"></script>
+
+ 
   </body>
 </html>
